@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Akhil Kandoi | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Akhil Kandoi: RAG, explainable AI and transformer fine-tuning projects.">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><text x='16' y='22' font-size='15' text-anchor='middle' fill='white'>AK</text></svg>">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="wrap"><a class="brand" href="#home">Akhil Kandoi</a>
+            <div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a
+                    href="#skills">Skills</a><a href="#education">Education</a><a
+                    href="#certificates">Certificates</a><a href="#contact">Contact</a></div><button class="btn ghost"
+                id="tm" style="padding:5px 14px;font-size:.92rem;border-radius:20px">Light</button><a class="btn"
+                id="dl" href="Akhil_Resume.pdf" download="Akhil_Kandoi_Resume.pdf">↓ Resume</a>
+        </nav>
+    </header>
+    <main class="wrap">
+        <div class="hero" id="home">
+            <div>
+                <p class="kick">RAG / Transformer fine-tuning / Explainable AI</p>
+                <h1>Akhil Kandoi</h1>
+                <p class="lead">I build machine learning systems and measure whether they work.</p>
+                <p>I’m a final-year Computer Engineering (AI) student at Marwadi University. My projects cover retrieval
+                    (RAG), explainable AI and transformer fine-tuning, much of it running on local hardware.</p><a
+                    class="btn ghost" href="#contact">Get in touch</a>
+            </div>
+            <div class="box">
+                <h2 class="bt">Project results</h2>
+                <ul>
+                    <li><small>Blink-to-speech</small><b>26.7% fewer</b><span>Blinks needed per sentence, on
+                            average</span></li>
+                    <li><small>File search (RAG)</small><b>86% → 100%</b><span>Right file found in the top 10
+                            results</span></li>
+                    <li><small>File search (RAG)</small><b>36% → 48%</b><span>Right file ranked first</span></li>
+                    <li><small>UAV localization</small><b>4.6 → 4.29 m</b><span>Average position error, against mean
+                            pooling</span></li>
+                </ul>
+            </div>
+        </div>
+        <section id="about">
+            <h2>About me</h2>
+            <div class="prose">
+                <p>I’m a final-year Computer Engineering student building end-to-end ML systems. I have experience in
+                    RAG, transformer fine-tuning, NLP, explainable AI and local-LLM pipelines, with a focus on model
+                    evaluation and benchmarking.</p>
+                <p>I mostly work with Python, PyTorch, Hugging Face Transformers, Ollama, ChromaDB and FastAPI.</p>
+                <p>In my free time, I like to read.</p>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="cards">
+                <article class="c0">
+                    <div class="txt" data-md="content/projects/blink-to-speech-communication.md">
+                        <p class="num">01 Project</p>
+                    </div>
+                    <div class="vis"><svg viewBox="0 0 320 220" role="img"
+                            aria-label="HELP in Morse code, spoken aloud"><text class="m" x="16" y="22">blinks to morse
+                                to speech</text>
+                            <rect class="f" x="48" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="59" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="70" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="81" y="55" width="6" height="6" rx="3" /><text class="t"
+                                text-anchor="middle" x="67.5" y="85">H</text>
+                            <rect class="f" x="109" y="55" width="6" height="6" rx="3" /><text class="t"
+                                text-anchor="middle" x="112.0" y="85">E</text>
+                            <rect class="f" x="137" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="148" y="55" width="18" height="6" rx="3" />
+                            <rect class="f" x="171" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="182" y="55" width="6" height="6" rx="3" /><text class="t"
+                                text-anchor="middle" x="162.5" y="85">L</text>
+                            <rect class="f" x="210" y="55" width="6" height="6" rx="3" />
+                            <rect class="f" x="221" y="55" width="18" height="6" rx="3" />
+                            <rect class="f" x="244" y="55" width="18" height="6" rx="3" />
+                            <rect class="f" x="267" y="55" width="6" height="6" rx="3" /><text class="t"
+                                text-anchor="middle" x="241.5" y="85">P</text>
+                            <path class="l" d="M160 98v30m-8-9l8 9 8-9" />
+                            <rect class="s" x="60" y="140" width="200" height="52" rx="14" /><text class="t"
+                                text-anchor="middle" x="160" y="171">“Help”</text>
+                        </svg></div>
+                </article>
+                <article class="c1">
+                    <div class="txt" data-md="content/projects/offline-pc-file-assistant.md">
+                        <p class="num">02 Project</p>
+                    </div>
+                    <div class="vis"><svg viewBox="0 0 320 220" role="img" aria-hidden="true"><text class="m" x="16"
+                                y="22">four searches, one ranked list</text><text class="m" x="16" y="59">vector</text>
+                            <path class="l" d="M82 55C130 55 130 118 172 118" /><text class="m" x="16"
+                                y="101">keyword</text>
+                            <path class="l" d="M82 97C130 97 130 118 172 118" /><text class="m" x="16"
+                                y="143">filename</text>
+                            <path class="l" d="M82 139C130 139 130 118 172 118" /><text class="m" x="16"
+                                y="185">summary</text>
+                            <path class="l" d="M82 181C130 181 130 118 172 118" />
+                            <rect class="f" x="174" y="68" width="128" height="18" rx="4" />
+                            <rect class="d" x="174" y="98" width="104" height="18" rx="4" />
+                            <rect class="d" x="174" y="128" width="86" height="18" rx="4" />
+                            <rect class="d" x="174" y="158" width="68" height="18" rx="4" />
+                        </svg></div>
+                </article>
+                <article class="c2">
+                    <div class="txt" data-md="content/projects/explainable-uav-localization.md">
+                        <p class="num">03 Project</p>
+                    </div>
+                    <div class="vis"><svg viewBox="0 0 320 220" role="img" aria-hidden="true"><text class="m" x="16"
+                                y="22">four drones, one position estimate</text>
+                            <path class="l" stroke-dasharray="4 5" d="M50 55L160 120" />
+                            <path class="s" d="M36 47L64 63M36 63L64 47" />
+                            <circle class="s" cx="36" cy="47" r="6" />
+                            <circle class="s" cx="64" cy="47" r="6" />
+                            <circle class="s" cx="36" cy="63" r="6" />
+                            <circle class="s" cx="64" cy="63" r="6" />
+                            <path class="l" stroke-dasharray="4 5" d="M270 60L160 120" />
+                            <path class="s" d="M256 52L284 68M256 68L284 52" />
+                            <circle class="s" cx="256" cy="52" r="6" />
+                            <circle class="s" cx="284" cy="52" r="6" />
+                            <circle class="s" cx="256" cy="68" r="6" />
+                            <circle class="s" cx="284" cy="68" r="6" />
+                            <path class="l" stroke-dasharray="4 5" d="M60 185L160 120" />
+                            <path class="s" d="M46 177L74 193M46 193L74 177" />
+                            <circle class="s" cx="46" cy="177" r="6" />
+                            <circle class="s" cx="74" cy="177" r="6" />
+                            <circle class="s" cx="46" cy="193" r="6" />
+                            <circle class="s" cx="74" cy="193" r="6" />
+                            <path class="l" stroke-dasharray="4 5" d="M260 180L160 120" />
+                            <path class="s" d="M246 172L274 188M246 188L274 172" />
+                            <circle class="s" cx="246" cy="172" r="6" />
+                            <circle class="s" cx="274" cy="172" r="6" />
+                            <circle class="s" cx="246" cy="188" r="6" />
+                            <circle class="s" cx="274" cy="188" r="6" />
+                            <circle class="s" cx="160" cy="120" r="26" />
+                            <circle class="f" cx="160" cy="120" r="6" />
+                        </svg></div>
+                </article>
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="sk">
+                <h3>Languages</h3>
+                <p class="tags"><span>Python</span><span>SQL</span><span>C++</span></p>
+            </div>
+            <div class="sk">
+                <h3>ML and deep learning</h3>
+                <p class="tags"><span>PyTorch</span><span>Scikit-learn</span><span>SHAP</span></p>
+            </div>
+            <div class="sk">
+                <h3>GenAI</h3>
+                <p class="tags"><span>Ollama</span><span>Hugging Face Transformers</span></p>
+            </div>
+            <div class="sk">
+                <h3>Data and vector stores</h3>
+                <p class="tags"><span>ChromaDB</span><span>SQLite</span></p>
+            </div>
+            <div class="sk">
+                <h3>Computer vision</h3>
+                <p class="tags"><span>MediaPipe</span></p>
+            </div>
+            <div class="sk">
+                <h3>Backend and tools</h3>
+                <p class="tags"><span>FastAPI</span><span>Docker</span><span>Git</span></p>
+            </div>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <div class="grid">
+                <div>
+                    <h3>B.Tech in Computer Engineering (AI)</h3>
+                    <p>Marwadi University, Rajkot, Gujarat<br>2023 to 2027, CGPA 8.92/10</p>
+                </div>
+            </div>
+        </section>
+        <section id="certificates">
+            <h2>Certifications</h2>
+            <div class="grid">
+                <div>
+                    <h3><a href="https://drive.google.com/file/d/1v9gE8nXL2s-9O1jl7qLz1lodNSGTpUIv/view?usp=sharing"
+                            target="_blank" rel="noopener">Intro to MCP ↗</a></h3>
+                    <p>Anthropic certificate, June 2026</p>
+                </div>
+                <div>
+                    <h3><a href="https://drive.google.com/file/d/1Y0_AeZJ5_ZyoI_RleHM21FgtGyO7ZVpP/view?usp=sharing"
+                            target="_blank" rel="noopener">Azure Fundamentals ↗</a></h3>
+                    <p>Microsoft certificate, March 2026</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="panel">
+                <h2>Let’s talk about ML that can be measured</h2>
+                <p>I’m happy to talk about ML projects and opportunities. The quickest way to reach me is email or
+                    LinkedIn.</p>
+                <div class="row"><a class="mail" href="mailto:akhilkandoi1@gmail.com">akhilkandoi1@gmail.com</a><button
+                        class="pill" id="cp">Copy email</button></div>
+                <div class="row"><a class="soc" href="https://github.com/akhilkandoi" target="_blank" rel="noopener"
+                        aria-label="GitHub" title="GitHub"><svg class="ic" fill="currentColor" aria-hidden="true"
+                            role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                        </svg></a><a class="soc" href="https://linkedin.com/in/akhilkandoi1" target="_blank"
+                        rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic" fill="currentColor"
+                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path
+                                d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
+                        </svg></a><a class="soc" href="https://leetcode.com/u/tls28" target="_blank" rel="noopener"
+                        aria-label="LeetCode" title="LeetCode"><svg class="ic" fill="currentColor" aria-hidden="true"
+                            role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" />
+                        </svg></a></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap foot">
+            <div>
+                <h3>© 2026 Akhil Kandoi</h3>
+                <p>AI/ML engineer: RAG, explainable AI and transformer fine-tuning</p>
+            </div>
+            <div class="row"><a class="soc" href="https://github.com/akhilkandoi" target="_blank" rel="noopener"
+                    aria-label="GitHub" title="GitHub"><svg class="ic" fill="currentColor" aria-hidden="true" role="img"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg></a><a class="soc" href="https://linkedin.com/in/akhilkandoi1" target="_blank" rel="noopener"
+                    aria-label="LinkedIn" title="LinkedIn"><svg class="ic" fill="currentColor" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path
+                            d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
+                    </svg></a><a class="pill" href="#home">Back to top ↑</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
